@@ -30,7 +30,7 @@ NextHeaderOffset/Size 算出精确结束位置，并对 StartHeaderCRC 做校验
 
 用法
 ----
-    python carve_archive.py "女王之刃NCED - 副本.mp4"
+    python carve_archive.py "示例.mp4"
     python carve_archive.py xxx.mp4 --list            # 只分析，不写文件
     python carve_archive.py xxx.mp4 --carrier         # 顺带切出前段视频
     python carve_archive.py xxx.mp4 -o D:\\out --md5
@@ -844,7 +844,7 @@ def main(argv=None) -> int:
         description="从伪装文件中切出内嵌压缩包（不解密，只切割）",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="示例:\n"
-               '  python carve_archive.py "女王之刃NCED - 副本.mp4"\n'
+               '  python carve_archive.py "示例.mp4"\n'
                "  python carve_archive.py xxx.mp4 --list --carrier\n"
                "  python carve_archive.py D:\\PC --recursive -o D:\\out")
     ap.add_argument("targets", nargs="+", help="文件或目录")

@@ -30,8 +30,8 @@ import carve_archive as ca                                    # noqa: E402
 ca.QUIET = True                     # 关掉引擎自带的进度输出，由界面接管
 
 SETTINGS_FILE = os.path.join(HERE, "settings.json")
-# 启动默认目录：不记录上次路径。主版固定 D:\yx\PC；便携版在 启动.bat 里设 CARVE_NO_HOME=1 → 空（不预设目录）。
-DEFAULT_DIR = "" if os.environ.get("CARVE_NO_HOME") else (os.environ.get("CARVE_HOME") or r"D:\yx\PC")
+# 启动默认目录：不记录上次路径。主版在 启动.bat 里设 CARVE_HOME；便携版设 CARVE_NO_HOME=1 → 空（不预设目录）。
+DEFAULT_DIR = "" if os.environ.get("CARVE_NO_HOME") else os.environ.get("CARVE_HOME", "")
 CFG = {"out_dir": "", "init_dir": "", "carrier": False, "all": False, "md5": False}
 SKIP_EXT = {".py", ".bat", ".cmd", ".json", ".lnk"}
 
