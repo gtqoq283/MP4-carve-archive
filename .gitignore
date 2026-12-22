@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*_carved.*
+*_carrier.*
+*.part
+.DS_Store
+Thumbs.db
+# 发布产物走 Releases 附件，不进仓库
+release/
